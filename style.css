@@ -1,0 +1,17 @@
+.page-container{
+    margin: 0 auto;
+    width: 80%;
+    background-image: url('Screenshot 2026-05-25 123352.png');
+}
+
+.header{
+    font-family: arial, sans-serif;
+    font-size: 25px;
+    border-width: 2px;
+    border-color: #550000;
+    border-style: solid;
+    background-color: #550000;
+    border-radius: 20px;
+    color: white;
+    padding-left: 30px;
+}
